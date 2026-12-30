@@ -1,0 +1,256 @@
+{
+  "43d2482f5017dd4e71b56d1ee7a25da8": {
+    "output": {
+      "summary": "कल्पितगाव येथील शेतकरी विमल शंकर राठोड यांनी ठिबक सिंचन अनुदानासाठी अर्ज दाखल केला आहे. सध्या अर्ज अंतिम मंजुरी बाकी या टप्प्यावर असून मोका तपासणी आणि अनुदानाची शिफारस झाली आहे.",
+      "attention": [
+        "बिलापेक्षा कमी साहित्य शेतावर आढळले."
+      ]
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T16:55:17.168Z"
+  },
+  "64c98099becd8d50db4c8ee98684afbc": {
+    "output": {
+      "summary": "नमुनेवाडी येथील सर्वसाधारण प्रवर्गातील शेतकरी अरुण सखाराम जगताप यांनी १.८ हेक्टर क्षेत्रापैकी १ हेक्टर क्षेत्रासाठी ठिबक सिंचन अनुदानाचा अर्ज केला आहे. कागदपत्रे आणि मोका तपासणी पूर्ण झाली असून सध्या अर्ज अंतिम मंजुरी बाकी या टप्प्यात आहे.",
+      "attention": []
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T16:56:23.303Z"
+  },
+  "7f3ccedbdefba3cfead7a9dd074fea0b": {
+    "output": {
+      "summary": "नमुनेवाडी येथील सर्वसाधारण प्रवर्गातील शेतकरी प्रकाश नामदेव चव्हाण यांनी १.५ हेक्टर एकूण जमिनीपैकी १ हेक्टर क्षेत्रासाठी ठिबक सिंचन अनुदानाची मागणी केली आहे. त्यांनी अर्ज दाखल केल्यानंतर सहायक कृषी अधिकाऱ्यांनी कागदपत्रे व दरपत्रक तपासले असून सद्यस्थितीत प्रकरण पूर्वसंमती बाकी आहे.",
+      "attention": [
+        "याच जमिनीवर ४ वर्षांपूर्वी लाभ घेतल्याची नोंद आहे व ७ वर्षे पूर्ण झालेली नाहीत."
+      ]
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T16:53:53.029Z"
+  },
+  "e8733fb07b66805a1ba105d3ad95dfbf": {
+    "output": {
+      "summary": "डेमोपूर गावातील शेतकरी लता मारुती कांबळे यांनी ठिबक सिंचन अनुदानासाठी अर्ज दाखल केला आहे. कागदपत्रांची तपासणी पूर्ण झाली असून सहाय्यक कृषी अधिकारी यांनी पूर्वसंमतीसाठी शिफारस केली आहे. सध्या पूर्वसंमती बाकी आहे.",
+      "attention": []
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T16:55:10.583Z"
+  },
+  "3ff5ea2332c91cf203742758c9621a03": {
+    "output": {
+      "summary": "Lata Maruti Kamble from Demopur applied for a drip irrigation subsidy. The Assistant Agriculture Officer checked the papers and recommended the application for pre-approval. The current step is waiting for pre-approval.",
+      "attention": []
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T17:00:49.498Z"
+  },
+  "735414e82bd84a694a7d63d4842c00a0": {
+    "output": {
+      "summary": "Vimal Shankar Rathod from Kalpitgaon applied for a drip irrigation subsidy for 0.6 hectares of land. The application has received pre-approval, the system was installed, and a farm check was recorded. The case is now waiting for final approval.",
+      "attention": [
+        "Less material was found on the farm than billed.",
+        "750 metres of lateral was found less, while the rest of the set is working.",
+        "Calculate the subsidy according to the actually found length."
+      ]
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T17:00:49.308Z"
+  },
+  "7f7e2d95cb8022131df621f29bc3832c": {
+    "output": {
+      "summary": "Prakash Namdev Chavan from Namunewadi applied for a drip irrigation subsidy for 1 hectare of land. The Assistant Agriculture Officer checked the papers and sent the case forward for pre-approval. The case currently waits for pre-approval.",
+      "attention": [
+        "A subsidy was taken on this land 4 years ago and 7 years have not passed."
+      ]
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T17:00:44.958Z"
+  },
+  "84e78b55b2ebc9043c7319e525137c48": {
+    "output": {
+      "land_area": {
+        "value": "०.८०",
+        "status": "clear"
+      },
+      "land_name": {
+        "value": "रमेश विठुल पाटील",
+        "status": "unsure"
+      },
+      "quote_gst": {
+        "value": "27DEMOA0001A1Z5",
+        "status": "clear"
+      },
+      "quote_name": {
+        "value": "रमेश विठुल पाटील",
+        "status": "unsure"
+      },
+      "land_survey": {
+        "value": "१४२/२",
+        "status": "clear"
+      },
+      "quote_survey": {
+        "value": "१४२/२",
+        "status": "clear"
+      }
+    },
+    "model": "gemini-3.1-flash-lite",
+    "at": "2026-12-29T17:01:53.270Z"
+  },
+  "a8584f94685f133e1568c985d2c11424": {
+    "output": {
+      "land_area": {
+        "value": "०.८०",
+        "status": "clear"
+      },
+      "land_name": {
+        "value": "रमेश विठल पाटील",
+        "status": "unsure"
+      },
+      "quote_gst": {
+        "value": "27DEMOA0001A1Z5",
+        "status": "clear"
+      },
+      "quote_name": {
+        "value": "रमेश विठल पाटिल",
+        "status": "unsure"
+      },
+      "land_survey": {
+        "value": "१४२/२",
+        "status": "clear"
+      },
+      "quote_survey": {
+        "value": "१४२/२",
+        "status": "clear"
+      }
+    },
+    "model": "gemini-3.1-flash-lite",
+    "at": "2026-12-29T16:59:42.563Z"
+  },
+  "aab14533c7d3ffcb5634bd7319a471db": {
+    "output": {
+      "land_area": {
+        "value": "१.२०",
+        "status": "clear"
+      },
+      "land_name": {
+        "value": "दत्तात्रय रामू साळुंखे",
+        "status": "unsure"
+      },
+      "quote_gst": {
+        "value": "27DEMOA0001A1Z5",
+        "status": "clear"
+      },
+      "quote_name": {
+        "value": "दत्तात्रय रामू साळुंखे",
+        "status": "unsure"
+      },
+      "land_survey": {
+        "value": "५६/३",
+        "status": "clear"
+      },
+      "quote_survey": {
+        "value": "५६/३",
+        "status": "clear"
+      }
+    },
+    "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+    "at": "2026-12-29T16:59:39.967Z"
+  },
+  "bd94c4be5746cc052815bea4ada320f9": {
+    "output": {
+      "land_area": {
+        "value": "०.८०",
+        "status": "clear"
+      },
+      "land_name": {
+        "value": "कमल बाळू गायकवाड",
+        "status": "clear"
+      },
+      "quote_gst": {
+        "value": "27DEMOA0001A1Z5",
+        "status": "clear"
+      },
+      "quote_name": {
+        "value": "कमल बाळू गायकवाड",
+        "status": "clear"
+      },
+      "land_survey": {
+        "value": "२३/४",
+        "status": "clear"
+      },
+      "quote_survey": {
+        "value": "२३/४",
+        "status": "clear"
+      }
+    },
+    "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+    "at": "2026-12-29T17:01:56.271Z"
+  },
+  "dbdca90cccdf0407ffe6adb5eb2a2621": {
+    "output": {
+      "land_area": {
+        "value": "",
+        "status": "unreadable"
+      },
+      "land_name": {
+        "value": "कमल बाळू गायकवाड",
+        "status": "clear"
+      },
+      "quote_gst": {
+        "value": "27DEMOA0001A1Z5",
+        "status": "clear"
+      },
+      "quote_name": {
+        "value": "कमल बाळू गायकवाड",
+        "status": "clear"
+      },
+      "land_survey": {
+        "value": "२३/४",
+        "status": "clear"
+      },
+      "quote_survey": {
+        "value": "२३/४",
+        "status": "clear"
+      }
+    },
+    "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+    "at": "2026-12-29T16:59:39.250Z"
+  },
+  "dc7abc7ed58d87b7c2123bca60fe330e": {
+    "output": {
+      "summary": "Arun Sakharam Jagtap from Namunewadi applied for a drip irrigation subsidy. The application has been checked, pre-approved, and the farm check has been recorded with a recommendation for the subsidy. The current step is waiting for final approval.",
+      "attention": []
+    },
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-29T17:01:53.078Z"
+  },
+  "f1817c0ce914348847039219cd7c6669": {
+    "output": {
+      "land_area": {
+        "value": "१.२०",
+        "status": "clear"
+      },
+      "land_name": {
+        "value": "सुनीता गणपत जाधव",
+        "status": "unsure"
+      },
+      "quote_gst": {
+        "value": "27DEMOA0001A1Z5",
+        "status": "clear"
+      },
+      "quote_name": {
+        "value": "सुनीता गणपत जाधव",
+        "status": "unsure"
+      },
+      "land_survey": {
+        "value": "८७/१",
+        "status": "clear"
+      },
+      "quote_survey": {
+        "value": "८७/१",
+        "status": "clear"
+      }
+    },
+    "model": "gemini-3.1-flash-lite",
+    "at": "2026-12-29T16:59:38.908Z"
+  }
+}

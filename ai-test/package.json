@@ -1,0 +1,13 @@
+{
+  "name": "thibak-sathi-ai-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "papers": "node make-papers.mjs",
+    "check": "node test-gemini.mjs --check",
+    "test": "node test-gemini.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0"
+  }
+}

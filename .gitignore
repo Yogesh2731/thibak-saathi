@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.next/
+.vercel/
+ai-test/results/
+
+# Local database and build leftovers
+.data/
+*.tsbuildinfo
+next-env.d.ts
