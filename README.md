@@ -2,7 +2,7 @@
 
 A small workflow app, in Marathi, for the agriculture officers in Maharashtra who handle **drip irrigation subsidy** applications. It shows what is urgent, checks the papers against the rules, and takes each application through four officer steps. AI helps with reading and writing. The officer always decides.
 
-**Live app:** _link will be added when the app is online_
+**Live app:** <https://thibak-saathi.vercel.app>
 
 **Login:** choose any officer on the login page. All four use the password `thibak-2027`.
 
