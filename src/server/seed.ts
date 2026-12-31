@@ -11,7 +11,7 @@ import {
 import type { Db } from "./db";
 import { DEMO_GST, readingsFrom, yearsAgo } from "./demo-farmer";
 import { DEMO_PASSWORD, DEMO_USERS } from "./demo-users";
-import { hashPassword } from "./password";
+import { hashPassword, passwordMatches } from "./password";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -213,6 +213,13 @@ export async function seedDemo(tx: Db, now: Date): Promise<void> {
     ]);
   }
   for (const story of stories(now)) await play(tx, story, now);
+}
+
+/** Passwords are stored in the database, so a new DEMO_PASSWORD has to be copied there too. */
+export async function updateDemoPassword(tx: Db, password: string): Promise<void> {
+  const users = await tx.query<{ password_hash: string }>("select password_hash from users");
+  if (users.every((u) => passwordMatches(password, u.password_hash))) return;
+  await tx.query("update users set password_hash = $1", [hashPassword(password)]);
 }
 
 /** Clears everything and starts the demo again with fresh dates. */

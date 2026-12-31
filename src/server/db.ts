@@ -2,7 +2,8 @@ import "server-only";
 import { mkdirSync } from "node:fs";
 import path from "node:path";
 import { SCHEMA } from "./schema";
-import { seedDemo } from "./seed";
+import { DEMO_PASSWORD } from "./demo-users";
+import { seedDemo, updateDemoPassword } from "./seed";
 
 /** The small part of a database we need, so local and hosted Postgres look the same. */
 export interface Db {
@@ -66,6 +67,7 @@ export async function prepare(db: Connection): Promise<Connection> {
     await tx.query(SETUP_LOCK);
     const [row] = await tx.query<{ n: number }>("select count(*)::int as n from users");
     if (row!.n === 0) await seedDemo(tx, new Date());
+    await updateDemoPassword(tx, DEMO_PASSWORD);
   });
   return db;
 }

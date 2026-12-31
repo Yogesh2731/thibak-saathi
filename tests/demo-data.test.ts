@@ -7,7 +7,8 @@ import {
 } from "@/server/applications";
 import { connectLocal, prepare } from "@/server/db";
 import { readingsFrom } from "@/server/demo-farmer";
-import { resetDemo } from "@/server/seed";
+import { passwordMatches } from "@/server/password";
+import { resetDemo, updateDemoPassword } from "@/server/seed";
 
 type Connection = Awaited<ReturnType<typeof connectLocal>>;
 let db: Connection;
@@ -106,6 +107,17 @@ describe("saving changes", () => {
   it("does not let anyone edit or delete history", async () => {
     await expect(db.query("update history set reason = 'x'")).rejects.toThrow(/only be added/);
     await expect(db.query("delete from history")).rejects.toThrow(/only be added/);
+  });
+
+  it("uses a new demo password without touching the applications", async () => {
+    const hash = async () => (await db.query<{ password_hash: string }>("select password_hash from users where id = 'taluka'"))[0]!.password_hash;
+    const before = await listApplications(db);
+    await db.transaction((tx) => updateDemoPassword(tx, "a-new-one"));
+    const changed = await hash();
+    expect([passwordMatches("a-new-one", changed), passwordMatches("thibak-2027", changed)]).toEqual([true, false]);
+    await db.transaction((tx) => updateDemoPassword(tx, "a-new-one"));
+    expect(await hash()).toBe(changed);
+    expect(await listApplications(db)).toEqual(before);
   });
 
   it("can start the demo again", async () => {

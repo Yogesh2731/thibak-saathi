@@ -9,4 +9,4 @@ export const DEMO_USERS: { id: string; role: Role; nameMr: string; nameEn: strin
 ];
 
 /** Public on purpose: it opens made-up data only, and reviewers need it. */
-export const DEMO_PASSWORD = process.env.DEMO_PASSWORD || "thibak-2027";
+export const DEMO_PASSWORD = process.env.DEMO_PASSWORD?.trim() || "thibak-2027";
